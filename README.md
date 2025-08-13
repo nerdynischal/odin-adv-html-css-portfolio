@@ -1,6 +1,7 @@
 # Odin Portfolio Practice
 
-Advanced HTML & CSS practice project from The Odin Project.
+- Advanced HTML & CSS practice project from The Odin Project
+- trying to keep it as vanilla as possible
 
 ## Acknowledgments
 
