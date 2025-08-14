@@ -1,7 +1,8 @@
 # Odin Portfolio Practice
 
-- Advanced HTML & CSS practice project from The Odin Project
-- trying to keep it as vanilla as possible
+The final HTML/CSS project from The Odin Project to create a responsive portfolio site. The main focus was on trying to keep it as vanilla as possible and focus on responsiveness.
+
+[Live preview]()
 
 ## Acknowledgments
 
